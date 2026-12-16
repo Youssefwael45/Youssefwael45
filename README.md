@@ -31,7 +31,7 @@
 | 🧩 **[Cypher Admin Prototype](https://github.com/Youssefwael45/computer-app-)** | Early prototype of the Cypher data model: a 27-table schema, an MVC REST API and an admin dashboard | Node.js · Express · MySQL · React |
 | 🔧 **[FixFinder Database](https://github.com/Youssefwael45/FixFinder-Database-Project)** | Home repair platform database: EER, relational model, DDL / DML / DQL / DCL and PL/SQL | Oracle · SQL · PL/SQL |
 | 🧹 **[Smart Data Engine](https://github.com/Youssefwael45/automat-analysis-)** | Interactive CSV cleaning, statistics and visualization tool | Python · pandas · Seaborn |
-| 🛒 **[MAX-Tech Store](https://github.com/Youssefwael45/MAX-Tech-A-JavaScript-Powered-E-commerce-Front-End)** | Multi-page e-commerce front end with a cart, filtering and form validation ([live demo](https://youssefwael45.github.io/MAX-Tech-A-JavaScript-Powered-E-commerce-Front-End/)) | HTML · CSS · jQuery |
+| 🛒 **[MAX-Tech Store](https://github.com/Youssefwael45/MAX-Tech-A-JavaScript-Powered-E-commerce-Front-End)** | Multi-page e-commerce front end with a cart, filtering and form validation | HTML · CSS · jQuery |
 
 ---
 
