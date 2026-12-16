@@ -27,6 +27,9 @@
 |---|---|---|
 | 🚀 **[Falcon 9 Landing Prediction](https://github.com/Youssefwael45/falcon9-landing-ml)** | IBM Data Science capstone: a REST API and scraping pipeline, SQL EDA, a Folium map, a Plotly Dash app, and ML classifiers predicting first-stage landing (graded 15/15) | Python · scikit-learn · pandas · SQL · Dash |
 | 🛡️ **Cypher** *(private, graduation project)* | AI-powered bug bounty and vulnerability disclosure platform with ML severity prediction, duplicate-report detection and real-time notifications | FastAPI · React · PostgreSQL · Redis · Supabase · scikit-learn |
+| 🏗️ **MASS Excelencia** *(private, client project)* | Construction project-controls and Operations Research decision-support platform: critical-path (CPM) scheduling engine, multi-tenant SaaS, CI pipeline | FastAPI · PostgreSQL · Alembic · React · TypeScript · Tailwind |
+| 📦 **Secure Storehouse Inventory System** *(private, client project)* | Offline, LAN-deployed inventory system with role-based access (admin / officer / employee), stock transactions and an audit log | FastAPI · SQLAlchemy · PostgreSQL · React · Bootstrap |
+| 🏢 **Consultants Group Website** *(private, client project)* | Official website for an engineering consulting and asset valuation firm: services, certifications and clients | HTML · CSS · JavaScript |
 | 🥐 **[Bakery Shop](https://github.com/Youssefwael45/bakery-shop)** | Full-stack shop management with a REST API, role-based dashboard, orders, payments and deliveries | Node.js · Express · MySQL · React · MUI |
 | 🧩 **[Cypher Admin Prototype](https://github.com/Youssefwael45/computer-app-)** | Early prototype of the Cypher data model: a 27-table schema, an MVC REST API and an admin dashboard | Node.js · Express · MySQL · React |
 | 🔧 **[FixFinder Database](https://github.com/Youssefwael45/FixFinder-Database-Project)** | Home repair platform database: EER, relational model, DDL / DML / DQL / DCL and PL/SQL | Oracle · SQL · PL/SQL |
